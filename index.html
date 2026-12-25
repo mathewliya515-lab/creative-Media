@@ -43,8 +43,9 @@ nav.main>a:hover,nav.main .drop>button:hover{background:#f7e3cd;text-decoration:
 .mobile-nav details{border-bottom:1px solid var(--line);padding:6px 0}.mobile-nav summary{font-weight:800;cursor:pointer;padding:7px 4px}
 .mobile-nav details a{padding-left:18px;font-weight:600}
 .hero{position:relative;background:linear-gradient(120deg,#35202c 0%,#5a2c35 55%,#8a4630 100%);color:var(--cream);overflow:hidden;padding:0}
-.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5}
-.hero .shade{position:absolute;inset:0;background:linear-gradient(100deg,rgba(53,32,44,.94) 30%,rgba(90,44,53,.72) 62%,rgba(180,74,44,.38))}
+.hero img.bg{position:absolute;top:0;right:0;width:62%;height:100%;object-fit:cover;object-position:50% 10%;opacity:.97}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(53,32,44,.97) 0%,rgba(53,32,44,.94) 36%,rgba(70,38,48,.55) 56%,rgba(70,38,48,.12) 76%,rgba(70,38,48,0) 100%),linear-gradient(0deg,rgba(53,32,44,.35),rgba(53,32,44,0) 38%)}
+@media(max-width:1020px){.hero img.bg{width:100%;object-position:72% 8%;opacity:.6}.hero .shade{background:linear-gradient(90deg,rgba(53,32,44,.95) 0%,rgba(53,32,44,.86) 55%,rgba(70,38,48,.45) 100%)}}
 .hero-in{position:relative;display:grid;grid-template-columns:1.25fr .85fr;gap:44px;align-items:center;padding:84px 22px 92px}
 .hero .eyebrow{color:var(--apricot)}.hero p.lede{font-size:1.22rem;color:#f6e7d2;max-width:590px}
 .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
@@ -63,11 +64,11 @@ nav.main>a:hover,nav.main .drop>button:hover{background:#f7e3cd;text-decoration:
 .mock .pages-top{position:absolute;top:-6px;left:14px;width:150px;height:10px;background:repeating-linear-gradient(0deg,#fff8e8 0 2px,#e9dcc2 2px 3px);transform:skewX(-38deg);border-radius:2px}
 .mock .spine{position:absolute;left:0;top:0;width:26px;height:238px;border-radius:5px 0 0 5px;box-shadow:inset -5px 0 8px rgba(0,0,0,.28);display:flex;align-items:center;justify-content:center}
 .mock .spine span{writing-mode:vertical-rl;transform:rotate(180deg);color:#fff6e6;font-family:"Playfair Display",serif;font-size:.68rem;letter-spacing:.08em;max-height:210px;overflow:hidden;white-space:nowrap;border-top:1px solid rgba(201,138,61,.9);border-bottom:1px solid rgba(201,138,61,.9);padding:8px 0}
-.mock .board{position:absolute;left:24px;top:0;width:144px;height:238px;border-radius:3px 9px 9px 3px;padding:20px 14px 14px 20px;color:#fff6e6;text-align:left;box-shadow:inset 7px 0 12px rgba(0,0,0,.24),inset 0 0 0 2px rgba(255,246,230,.22);transition:transform .35s}
+.mock .board{position:absolute;left:24px;top:0;width:144px;height:238px;border-radius:3px 9px 9px 3px;padding:20px 14px 14px 20px;color:#fff6e6;text-align:left;overflow:hidden;box-shadow:inset 7px 0 12px rgba(0,0,0,.24),inset 0 0 0 2px rgba(255,246,230,.22);transition:transform .35s}
 .mock .board:before{content:"";position:absolute;inset:9px;border:1px solid rgba(255,246,230,.55);border-radius:3px;pointer-events:none}
 .book:hover .board{transform:rotateY(-9deg) translateY(-6px)}
-.mock .btitle{font-family:"Playfair Display",serif;font-weight:700;font-size:1.06rem;line-height:1.18}
-.mock .bauthor{margin-top:10px;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;opacity:.92}
+.mock .btitle{font-family:"Playfair Display",serif;font-weight:700;font-size:.98rem;line-height:1.18;max-width:100%;overflow-wrap:break-word;word-break:break-word;hyphens:auto}
+.mock .bauthor{margin-top:10px;font-size:.66rem;line-height:1.4;letter-spacing:.07em;text-transform:uppercase;opacity:.92;max-width:100%;overflow-wrap:anywhere;word-break:break-word}
 .mock .born{position:absolute;bottom:16px;left:20px;font-size:.72rem;letter-spacing:.18em;opacity:.85}
 .mock:after{content:"";position:absolute;left:12px;right:-14px;bottom:-15px;height:17px;background:radial-gradient(ellipse at center,rgba(60,36,48,.38),transparent 68%)}
 .book h3{font-size:1.12rem;margin-bottom:2px}.book .muted{font-size:.92rem}
